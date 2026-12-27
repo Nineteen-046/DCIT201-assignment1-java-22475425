@@ -19,3 +19,8 @@ Delali's transactions:  1
 Joseph Ayitey(024****567): GHS6700.00
 Delali Boateng(024****245): GHS300.00
 
+There is no setBalance() because the balance should only change through deposit(), withdraw() and transfer(), which check the rules first. A setter would let other code set any amount and skip those checks.
+
+There is no getPin() because the PIN is a secret. The class only needs to check whether a PIN that is given to it is correct, so it never has to hand the PIN out.
+
+If balance were public, any code could write something like wallet.balance = 1000000 or make it negative. That would skip the amount check, the PIN, the daily limit and the transaction count.
