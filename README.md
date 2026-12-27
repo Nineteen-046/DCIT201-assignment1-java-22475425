@@ -1,4 +1,13 @@
-## Question 4:Abstraction
+## Question 4: Abstraction
+
+### How to run
+
+```
+cd q4-abstraction
+javac *.java
+java NotificationTest
+```
+
 ### Output
 SMS to 0241234567: Lectures start on Monday. (cost GHS 0.05)
 SMS to 0209876543: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA... (cost GHS 0.10)
@@ -10,7 +19,7 @@ SMS to 0241234567 scheduled for 2027-01-15 08:00
 SMS to 0209876543 scheduled for 2027-01-15 08:00
 Email to ama@st.ug.edu.gh scheduled for 2027-01-15 08:00
 
-### Creating a Notification object
+Notification object
 
 ```
 NotificationTest.java:6: error: Notification is abstract; cannot be instantiated
